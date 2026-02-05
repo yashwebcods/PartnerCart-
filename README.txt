@@ -22,7 +22,7 @@ Authentication: JWT
 
 Team Members:
 Mitul Bhimani
-Yes
-Ashish
-Niraj
-Pratik
+Yash Siddhapura
+Ashish GauSwami
+Niraj 
+Pratik 
